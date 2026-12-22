@@ -1,0 +1,171 @@
+body {
+    display: grid;
+    grid-template-columns: 12rem minmax(0, 1fr);
+    min-height: 100vh;
+    margin: 0;
+    box-sizing: border-box;
+    border-right: 1.5rem solid #1b4332;
+    align-content: start;
+    background-color: #101510;
+    color: #f5f5f5;
+}
+
+.sidebar {
+    display: flex;
+    min-height: 100vh;
+    box-sizing: border-box;
+    flex-direction: column;
+    gap: 0.75rem;
+    padding: 2rem 1rem;
+    background-color: #1b4332;
+    border-right: 3px solid #2e8b57;
+}
+
+.sidebar a {
+    display: block;
+    padding: 0.75rem 1rem;
+    border: 1px solid transparent;
+    border-radius: 999px;
+    background-color: transparent;
+    color: #f5f5f5;
+    text-decoration: none;
+    transition: background-color 200ms ease, border-color 200ms ease;
+}
+
+.sidebar a:hover,
+.sidebar a:focus-visible {
+    background-color: #101510;
+    border-color: #101510;
+}
+
+.page-content {
+    display: grid;
+    min-width: 0;
+    align-content: start;
+    justify-items: center;
+    padding: 0 1rem 2rem;
+    text-align: center;
+}
+
+h1 {
+    border-bottom: 3px solid #2e8b57;
+    padding-bottom: 0.25em;
+}
+
+p {
+    width: 100%;
+    max-width: 40rem;
+    box-sizing: border-box;
+    margin: 1rem 0;
+    text-align: center;
+}
+
+.page-content > p {
+    text-align: center;
+}
+
+.grief-page .page-content > p {
+    width: min(44rem, 100%);
+    text-align: left;
+    line-height: 1.7;
+}
+
+.story-image {
+    width: 12rem;
+    max-width: 40%;
+    height: auto;
+    margin: 0.25rem 0 0.5rem;
+    border: 3px solid #2e8b57;
+    border-radius: 0.5rem;
+}
+
+.story-image-left {
+    float: left;
+    margin-right: 1rem;
+}
+
+.story-image-right {
+    float: right;
+    margin-left: 1rem;
+}
+
+.story-image-large {
+    width: 15rem;
+    max-width: 45%;
+}
+
+.page-content > a {
+    color: #8fce9f;
+}
+
+.social-section {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    position: relative;
+    left: 6rem;
+    margin-top: 3.5rem;
+}
+
+.social-label {
+    margin-top: 0;
+}
+
+.social-links {
+    position: static;
+    width: fit-content;
+    margin: 0;
+    padding-left: 1.25rem;
+    line-height: 1.8;
+}
+
+.social-links a {
+    color: #8fce9f;
+    margin-top: 1.5rem;
+}
+
+.feature-image {
+    width: min(20rem, 100%);
+    height: auto;
+    margin: 1rem;
+    border: 3px solid #2e8b57;
+    border-radius: 0.5rem;
+    object-fit: cover;
+}
+
+.about-me {
+    margin: 1rem;
+    text-align: center;
+}
+
+@media (max-width: 42rem) {
+    body {
+        grid-template-columns: minmax(0, 1fr);
+        border-right-width: 0.75rem;
+    }
+
+    .sidebar {
+        min-height: auto;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        border-right: 0;
+        border-bottom: 3px solid #2e8b57;
+        padding: 1rem;
+    }
+
+    .page-content {
+        grid-column: 1;
+    }
+
+    .social-section {
+        left: 0;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .story-image {
+        width: 8rem;
+        max-width: 45%;
+    }
+}
